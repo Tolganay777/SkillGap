@@ -1,0 +1,5 @@
+{
+  "provider": "gemini",
+  "api_key": "СІЗДІҢ_GEMINI_КІЛТІҢІЗ",
+  "model": "gemini-flash-latest"
+}
